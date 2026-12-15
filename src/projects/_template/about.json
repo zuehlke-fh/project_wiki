@@ -1,0 +1,14 @@
+{
+  "title": "Your project name",
+  "year": "2026",
+  "description": {
+    "short": "One or two sentences: what is it and what does it do?"
+  },
+  "stats": {
+    "weight": "0.0 kg",
+    "cost": "~00 EUR",
+    "found-component": "What did you reuse or find?",
+    "microcontroller": "e.g. ESP8266 NodeMCU",
+    "keywords": ["Keyword 1", "Keyword 2", "Keyword 3"]
+  }
+}

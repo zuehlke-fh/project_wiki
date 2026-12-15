@@ -12,18 +12,7 @@ npm run build    # type-check + production build into dist/
 
 ## Adding a project
 
-Create `src/projects/project-documentation-<name>/` containing:
+Students: see [CONTRIBUTING.md](CONTRIBUTING.md) (fork, copy `src/projects/_template`, open a pull request).
 
-```
-about.json        # description.short and stats (weight, cost, microcontroller, keywords)
-images/           # all images; reference them from markdown as ../images/<file>
-readme/           # README.md, construction.md, learnings.md, result.md, timeline.md
-```
-
-Projects are discovered automatically. `public/projects/<name>/images` is a symlink to
-`src/projects/<name>/images` so the images exist in one place only; create the same
-symlink for a new project:
-
-```bash
-ln -s ../../../src/projects/<name>/images public/projects/<name>/images
-```
+A project is a folder `src/projects/project-documentation-<name>/` with `about.json`, `images/` and `readme/`.
+Projects are discovered automatically. Images are copied from `src/projects/<name>/images` to `public/projects/<name>/images` at build time (no symlinks needed).
